@@ -1,0 +1,25 @@
+name: serede_modern_dw
+version: '1.0.0'
+config-version: 2
+profile: serede_modern_dw
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+clean-targets: ["target", "dbt_packages"]
+models:
+  serede_modern_dw:
+    staging:
+      +schema: STAGING
+      +materialized: view
+    intermediate:
+      +schema: INTERMEDIATE
+      +materialized: ephemeral
+    marts:
+      +schema: MART
+      +materialized: table
+    semantic:
+      +schema: ANALYTICS
+      +materialized: view
+seeds:
+  serede_modern_dw:
+    +schema: SEEDS

@@ -1,0 +1,26 @@
+version: 2
+models:
+  - name: dim_technician
+    columns:
+      - name: technician_key
+        tests: [not_null, unique]
+      - name: technician_id
+        tests: [not_null, unique]
+  - name: dim_cost_center
+    columns:
+      - name: cost_center_key
+        tests: [not_null, unique]
+      - name: cost_center_id
+        tests: [not_null, unique]
+  - name: dim_product
+    columns:
+      - name: product_key
+        tests: [not_null, unique]
+      - name: product_code
+        tests: [not_null, unique]
+  - name: fact_service_order
+    columns:
+      - name: order_id
+        tests: [not_null, unique]
+      - name: date_key
+        tests: [not_null]

@@ -1,0 +1,13 @@
+version: 2
+sources:
+  - name: raw
+    database: "{{ env_var('SNOWFLAKE_DATABASE', 'SEREDE_DW') }}"
+    schema: RAW
+    tables:
+      - name: raw_service_orders
+        loaded_at_field: _INGESTED_AT
+        freshness:
+          warn_after: {count: 24, period: hour}
+          error_after: {count: 72, period: hour}
+      - name: raw_technicians
+      - name: raw_cost_centers

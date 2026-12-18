@@ -111,3 +111,5 @@ A view SQL não é, por si só, um cubo OLAP nem substitui um modelo tabular com
 ## Segurança e custos
 
 Nunca versionar segredos ou dados reais. Restringir consumidores ao schema de analytics; não conceder acesso RAW a usuários de negócio. Aplicar masking/RLS conforme requisitos. Configurar auto-suspend, auto-resume e dimensionamento do warehouse.
+
+**Autor:** **Renato da Silva Mesquita** — Especialista em BI | Engenheiro de Dados | Arquiteto de Dados
